@@ -1,0 +1,4 @@
+{
+  "age": {"Description": "Age of the donor at death", "Units": "year"},
+  "sex": {"Description": "Sex of the donor", "Levels": {"M": "male", "F": "female"}}
+}

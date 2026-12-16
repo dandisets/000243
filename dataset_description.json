@@ -1,8 +1,13 @@
 {
-"Name": "MRI data from a human ex vivo brainstem specimen", 
-"Description": "Magnetic resonance imaging (MRI) was used to acquire a 50 um resolution anatomical image of a human brainstem",
-"BIDSVersion": "1.0", 
-"DatasetType": "raw", 
-"License": "CC-BY-4.0"
+  "Name": "MRI data from a human ex vivo brainstem specimen",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": ["G Allan Johnson", "Evan Calabrese", "Satrajit Ghosh"],
+  "GeneratedBy": [
+    {"Name": "nifti-zarr-py", "Version": "1.0.0rc9+67.gf749ba8",
+     "Description": "OME-Zarr 0.6 (Zarr v3, sharded) copy of the NIfTI image, written with nii2zarr; NIfTI header embedded",
+     "CodeURL": "https://github.com/neuroscales/nifti-zarr-py"}
+  ],
+  "SourceDatasets": [{"URL": "https://dandiarchive.org/dandiset/000243"}]
 }
-
